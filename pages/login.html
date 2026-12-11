@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | VitalPet</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+
+            <a href="index.html" class="header-logo">
+                <img src="assets/icons/logo-extend.png" alt="VitalPet Clínica Veterinária">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav-menu">
+
+                <div class="nav-mobile-header">
+                    <button class="nav-back" id="nav-back" type="button" aria-label="Fechar menu">
+                        <span></span>
+                    </button>
+                </div>
+
+                <ul class="nav-list">
+                    <li>
+                        <a href="index.html#inicio">
+                            <span class="nav-icon">
+                                <img src="assets/icons/casaicon.svg" alt="">
+                            </span>
+                            Início
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#sobre">
+                            <span class="nav-icon">
+                                <img src="assets/icons/sobrenos.svg" alt="">
+                            </span>
+                            Sobre nós
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#servicos">
+                            <span class="nav-icon">
+                                <img src="assets/icons/nossosservicos.svg" alt="">
+                            </span>
+                            Nossos serviços
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#unidade">
+                            <span class="nav-icon">
+                                <img src="assets/icons/unidadevet.svg" alt="">
+                            </span>
+                            Unidade
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#contato">
+                            <span class="nav-icon">
+                                <img src="assets/icons/redesociais.png" alt="">
+                            </span>
+                            Redes sociais
+                        </a>
+                    </li>
+                </ul>
+
+                <a href="agendamento.html" class="nav-schedule">
+                    <span class="nav-schedule-icon">
+                        <img src="assets/icons/agenda.svg" alt="">
+                    </span>
+                    Agendar consulta
+                </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="login-main">
+
+        <section class="login-section">
+
+            <div class="login-card">
+
+                <div class="login-illustration">
+                    <img src="/assets/icons/pet.png" alt="Cachorrinho da VitalPet">
+                </div>
+
+                <div class="login-heading">
+                    <h1>Que bom te ver de novo!</h1>
+                </div>
+
+                <form class="login-form" action="#" method="POST">
+
+                    <div class="form-group">
+                        <label for="perfil">Selecione seu perfil</label>
+
+                        <select id="perfil" name="perfil" required>
+                            <option value="" selected disabled>Selecione uma opção</option>
+                            <option value="cliente">Cliente</option>
+                            <option value="veterinario">Veterinário</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+
+                        <input type="password" id="senha" name="senha" placeholder="Digite sua senha"
+                            autocomplete="current-password" required>
+                    </div>
+
+                    <div class="login-recovery">
+                        <a href="recuperar-senha.html">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        Entrar
+                    </button>
+
+                    <p class="login-register">
+                        Ainda não tem uma conta?
+                        <a href="cadastro.html">Cadastre-se!</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+                <h2>Amor que cuida,<br>cuidado que protege.</h2>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Central de Atendimento</h3>
+                <p>(11) 0000-0000</p>
+                <p>faleconosco@vitalpet.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>® 2026 VitalPet. Todos os direitos reservados.</p>
+            <p>SAC • Acessibilidade • Política de Privacidade • Termos de Uso</p>
+        </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+
+</body>
+
+</html>

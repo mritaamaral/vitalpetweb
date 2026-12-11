@@ -16,45 +16,24 @@
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/footer.css">
-    <script src="script.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="stylesheet" href="https://jsdelivr.net">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
     <link rel="shortcut icon" href="assets/icons/logo vitalpet.png">
 
+    <script src="js/menu.js" defer></script>
+    <script src="js/components.js" defer></script>
+
     <title>VitalPet | Clínica Veterinária</title>
 </head>
 
 <body>
-    <header class="header">
-        <div class="container header-container">
-            <a href="#inicio" class="header-logo">
-                <img src="assets/icons/logo-extend.png" alt="VitalPet Clínica Veterinária">
-            </a>
 
-            <nav class="nav" id="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre nós</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#unidade">Nossa unidade</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-
-            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu de navegação"
-                aria-expanded="false" aria-controls="nav-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
+    <div id="header"></div>
 
     <main>
         <section class="hero" id="inicio">
@@ -103,7 +82,7 @@
                         </a>
                         <p>
                             Já tem uma conta?
-                            <a href="#login">Faça seu login!</a>
+                            <a href="pages/login.html">Faça seu login!</a>
                         </p>
                     </div>
                 </div>
@@ -314,66 +293,7 @@
 
     </main>
 
-    <footer class="footer" id="footer">
-
-        <div class="container footer-container">
-
-            <div class="footer-brand">
-
-                <img src="assets/icons/logo-extend.png" alt="VitalPet">
-
-                <p>
-                    Amor que cuida,
-                    cuidado que protege.
-                </p>
-
-            </div>
-
-
-            <div class="footer-navigation">
-
-                <h3>Navegação</h3>
-
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre nós</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#unidade">Nossa unidade</a></li>
-                    <li><a href="#contato">Redes sociais</a></li>
-                </ul>
-
-            </div>
-
-
-            <div class="footer-contact">
-
-                <h3>Central de Atendimento</h3>
-
-                <p>☎ (11) 0000-0000</p>
-
-                <p>✉ faleconosco@vitalpet.com</p>
-
-            </div>
-
-        </div>
-
-
-        <div class="footer-bottom">
-
-            <p>
-                © 2026 VitalPet. Todos os direitos reservados.
-            </p>
-
-            <div class="footer-legal">
-                <a href="#">SAC</a>
-                <a href="#">Acessibilidade</a>
-                <a href="#">Política de Privacidade</a>
-                <a href="#">Termos de Uso</a>
-            </div>
-
-        </div>
-
-    </footer>
+    <div id="footer"></div>
 
 </body>
 
